@@ -1,5 +1,3 @@
-## Public mint button
-
 <img src="https://github.com/buildship-dev/webflow-nft-components/raw/main/public/images/screenshot.png" width="300" />
 
 ## How to use?
