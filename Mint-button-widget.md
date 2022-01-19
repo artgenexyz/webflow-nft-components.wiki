@@ -77,12 +77,12 @@ An example of advanced styling: a yellow-black theme with squared corners
    NETWORK_ID = 1
    MAX_PER_MINT = 20
    STYLES = {
-      primaryColor: "#000",
-      backgroundColor: "#fff202",
-      buttonTextColor: "#fff202",
-      secondaryTextColor: "#4c4c4c",
-      theme: "light",
-      corners: "squared"
+     primaryColor: "#000",
+     backgroundColor: "#fff202",
+     buttonTextColor: "#fff202",
+     secondaryTextColor: "#4c4c4c",
+     theme: "light",
+     corners: "squared"
    }
 </script>
 <script src="https://nftcomponents.vercel.app/static/js/main.js"></script>
