@@ -55,7 +55,7 @@ It's easy! Change `NETWORK_ID` in the code snippet:
 - Binance `NETWORK_ID = 56`
 - For others visit: https://chainlist.org/
 
-### How to style minting modal?
+### How to style minting dialog?
 To use a dark theme just set `theme: "dark"` in the custom code
 ```html
 <script>
