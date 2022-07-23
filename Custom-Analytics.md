@@ -1,7 +1,10 @@
 
-## Analytics
+## Mint Analytics
 
-How can you add analytics to your minting website? Currently, we support tracking these events:
+
+How can you add analytics to your minting website? You should follow this guide, but you might need some basic coding skills or know a dev who can help. 
+
+Currently, we support tracking these events:
 
 ```
 connect-wallet-success
@@ -24,9 +27,6 @@ To track ones you're interested in, append this code block to your Webflow Embed
     // example tracking event with data
     analytics.addEventListener('connect-wallet-success', (data) => console.log('connect-wallet-success', data));
 
-    // track event into your Yandex Metrika
-    analytics.addEventListener('connect-wallet-success', () => ym(99999, 'reachGoal', 'WalletConnected'));
-
     // track event into your Google Analytics
     analytics.addEventListener('connect-wallet-success', () => ga('send', 'event', 'WalletConnected'));
 
@@ -44,15 +44,11 @@ Full example:
 
 ```html
 <script>
-   CONTRACT_ADDRESS = "<your contract address here>"
+   CONTRACT_ADDRESS = "YOUR CONTRACT ADDRESS HERE"
    NETWORK_ID = 1
-   // insert Buildship whitelist ID to enable "Join whitelist"
-   JOIN_WHITELIST_ID = undefined
-   // for public mint
-   MAX_PER_MINT = 20
 </script>
-<script src="https://nftcomponents-git-feature-whitelist-buildship.vercel.app/static/js/main.js"></script>
-<link href="https://nftcomponents-git-feature-whitelist-buildship.vercel.app/static/css/main.css" rel="stylesheet">
+<script src="https://widget-presale.buildship.xyz/static/js/main.js"></script>
+<link href="https://widget-presale.buildship.xyz/static/css/main.css" rel="stylesheet">
 
 <script>
     analytics.addEventListener('public-sale-mint-success', () => ym(99999, 'reachGoal', 'MintSuccess'));
@@ -61,4 +57,4 @@ Full example:
 </script>
 ```
 
-If this doesn't work, first check the console for errors, and see if it outputs "ANALYTICS" when events are happening.
+If this doesn't work, first check your browser console for errors, and see if it outputs "ANALYTICS" when events are happening.
